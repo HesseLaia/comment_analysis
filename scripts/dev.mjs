@@ -5,7 +5,7 @@ import { resolve, extname, sep } from 'node:path';
 import status from '../netlify/functions/status.mjs';
 import analyze from '../netlify/functions/analyze.mjs';
 const root=resolve(fileURLToPath(new URL('../public',import.meta.url)));
-const types={'.html':'text/html; charset=utf-8','.js':'application/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.csv':'text/csv; charset=utf-8'};
+const types={'.html':'text/html; charset=utf-8','.js':'application/javascript; charset=utf-8','.mjs':'application/javascript; charset=utf-8','.json':'application/json; charset=utf-8','.css':'text/css; charset=utf-8','.csv':'text/csv; charset=utf-8'};
 const port=Number(process.env.PORT||4196);
 http.createServer(async(req,res)=>{
   try{

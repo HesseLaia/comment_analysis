@@ -1,0 +1,164 @@
+[
+  {
+    "id": "eval-01",
+    "pair_id": "pair-01",
+    "review_id": "e7e14a50bf8c292593c956f5ee5ad493f712ab5f8bb806121bd57b0d6d44fdbd",
+    "parent_asin": "B09D4ZT1RH",
+    "date_utc": "2017-05-24T01:50:41+00:00",
+    "text_sha256": "c7bf9bf0454c4874e0f316d8e5a3993f39f01d93021d68f79f46d231092bcd07",
+    "selection_stratum": "insufficient"
+  },
+  {
+    "id": "eval-02",
+    "pair_id": "pair-01",
+    "review_id": "d610a9391d4e558e811bbf8900d2a04091c6b1bf6f4c4d1f4d609ade9a58faec",
+    "parent_asin": "B09D4ZT1RH",
+    "date_utc": "2018-04-12T17:46:35.875000+00:00",
+    "text_sha256": "53331657ec203e31ecbb02334a38896c48a7ae1046198c6576e78c911a46243c",
+    "selection_stratum": "insufficient"
+  },
+  {
+    "id": "eval-03",
+    "pair_id": "pair-02",
+    "review_id": "b1c7988ca33645ffa65d3bff9b361c01ca03944a3b5b0c387aaa5ea061aabdd2",
+    "parent_asin": "B09D4ZT1RH",
+    "date_utc": "2017-07-26T18:10:27.421000+00:00",
+    "text_sha256": "e6baaa12b57926f4622e75c9409cd035f2d3d557f1c96d22f80d7f5ec3476666",
+    "selection_stratum": "single"
+  },
+  {
+    "id": "eval-04",
+    "pair_id": "pair-02",
+    "review_id": "0a40e84247ebbdaac0f6ba1010e10d8a88cd6b045871e6ae6f60bcae8e6c992c",
+    "parent_asin": "B09D4ZT1RH",
+    "date_utc": "2020-03-28T01:55:20.749000+00:00",
+    "text_sha256": "3e5343ddf28d4455179c83680006ed92258b3d308cd5bf6f0fa6b0bd7115af5d",
+    "selection_stratum": "single"
+  },
+  {
+    "id": "eval-05",
+    "pair_id": "pair-03",
+    "review_id": "3e2b54d3f1150077aeedd9608f1619a6788d06e470158674d84831ec3ca68cc4",
+    "parent_asin": "B09D4ZT1RH",
+    "date_utc": "2016-10-02T18:16:41+00:00",
+    "text_sha256": "500c1d94282ceb3c4d6b158dfe536c06772e759f26d8bb95d31104349e7d83f1",
+    "selection_stratum": "multi"
+  },
+  {
+    "id": "eval-06",
+    "pair_id": "pair-03",
+    "review_id": "b749e7389c70ad95d4f8a6453307826442d7ab681fa9abb27952569c208ed02c",
+    "parent_asin": "B09D4ZT1RH",
+    "date_utc": "2017-04-24T20:48:04+00:00",
+    "text_sha256": "fbc5f1c4e99de16dd9be80f3db70a74ffcc902a53be5446c126544618ad39a57",
+    "selection_stratum": "multi"
+  },
+  {
+    "id": "eval-07",
+    "pair_id": "pair-04",
+    "review_id": "79b3666ab84eb47350906908402455f7154f82ba3aaa88ee1e32b6fc2b572bf6",
+    "parent_asin": "B01MA3EYC5",
+    "date_utc": "2019-12-11T21:55:27.798000+00:00",
+    "text_sha256": "d095cc50d1aa63348f72e2071e1f8a206fe92d56b48a330ac7ec819b64b0e1a8",
+    "selection_stratum": "insufficient"
+  },
+  {
+    "id": "eval-08",
+    "pair_id": "pair-04",
+    "review_id": "73e102de21d14e27e1fecaca1a0ac5272c05da15aaaa8aaacd239b531e428721",
+    "parent_asin": "B01MA3EYC5",
+    "date_utc": "2023-03-25T18:02:00.513000+00:00",
+    "text_sha256": "c4f2f0f34c512e356042637f4dfae0b09de5dc7cdd7664ebefe813c86b3a4662",
+    "selection_stratum": "insufficient"
+  },
+  {
+    "id": "eval-09",
+    "pair_id": "pair-05",
+    "review_id": "c887947d917c7e9efeb674291aa879befa0ba1a2280387da5d228455a5e46716",
+    "parent_asin": "B01MA3EYC5",
+    "date_utc": "2020-09-08T18:08:25.283000+00:00",
+    "text_sha256": "f721fc0b5c72ab0b3a4a064586b25d384c46b2bb2790279cb7080eb3e90e8144",
+    "selection_stratum": "single"
+  },
+  {
+    "id": "eval-10",
+    "pair_id": "pair-05",
+    "review_id": "7ce3efafbc055ba0dfc76f4d3f4e88b4c4b5f155f5345c1e2385fd1f940dfd25",
+    "parent_asin": "B01MA3EYC5",
+    "date_utc": "2020-05-15T21:03:42.615000+00:00",
+    "text_sha256": "073e5429b442aa4e1aff2502ae43f699cf5a31b934691dcc5478e5d18edf25b3",
+    "selection_stratum": "single"
+  },
+  {
+    "id": "eval-11",
+    "pair_id": "pair-06",
+    "review_id": "195762bab004fe55e238181c353f407053fd275deb211af70c6d2ebc86a1856e",
+    "parent_asin": "B01MA3EYC5",
+    "date_utc": "2019-04-19T11:56:49.886000+00:00",
+    "text_sha256": "a32168e8e5995183c4aafba7441b5dc18dfcb418c5b3bee944e7261faa338833",
+    "selection_stratum": "multi"
+  },
+  {
+    "id": "eval-12",
+    "pair_id": "pair-06",
+    "review_id": "d155f38b76eb931c4f5e94bb87801c6ddc9b026f5501ac7be69c6b8d0696be6b",
+    "parent_asin": "B01MA3EYC5",
+    "date_utc": "2020-05-15T17:12:02.229000+00:00",
+    "text_sha256": "e11ddacbd0e1e8d3d66d39cb45eddb570c0611fd760bd02e100556f02c20e725",
+    "selection_stratum": "multi"
+  },
+  {
+    "id": "eval-13",
+    "pair_id": "pair-07",
+    "review_id": "ad8972f5c608dabdd664f0c880bb4c969de1f3043e224e0bd4d88c61fa1816de",
+    "parent_asin": "B0C58LJRDD",
+    "date_utc": "2021-04-13T12:38:37.254000+00:00",
+    "text_sha256": "52fea32bba9dc64de395ef14fa084b0c809da5cb39fc2cd5d66e7a52d1d5a09f",
+    "selection_stratum": "insufficient"
+  },
+  {
+    "id": "eval-14",
+    "pair_id": "pair-07",
+    "review_id": "fe225c33f8303ae825db6d63c7aefe40b5bcd505a8124e3c600c04128aa4676d",
+    "parent_asin": "B0C58LJRDD",
+    "date_utc": "2022-10-19T16:13:34.497000+00:00",
+    "text_sha256": "f4870cd0f21e5764ba859a7c0573d70ff13962ed2630b2488d8b9a6a59e4b9a1",
+    "selection_stratum": "insufficient"
+  },
+  {
+    "id": "eval-15",
+    "pair_id": "pair-08",
+    "review_id": "d2d8fa64353c0f024fbef3b251afab66557b5556258e89665b8c3e2945807b14",
+    "parent_asin": "B0C58LJRDD",
+    "date_utc": "2022-08-29T02:59:21.193000+00:00",
+    "text_sha256": "dbdfc9949b005a2d6095c71e034f6e5e58b493a7c61ce07d9729378dcfd0c640",
+    "selection_stratum": "single"
+  },
+  {
+    "id": "eval-16",
+    "pair_id": "pair-08",
+    "review_id": "8d8e5ac3c2bac369b0c807f3edc2dfb70337a129b42a4b96e23003281cfcc5a7",
+    "parent_asin": "B0C58LJRDD",
+    "date_utc": "2021-02-07T18:05:10.718000+00:00",
+    "text_sha256": "7f362433e80a3698bf6a35815ba31710e8da6520ed21e50f2aa95ad40a60e86e",
+    "selection_stratum": "single"
+  },
+  {
+    "id": "eval-17",
+    "pair_id": "pair-09",
+    "review_id": "934ab4e8730abe26442fca8359414e502885478ea2d425bde41e86858266729c",
+    "parent_asin": "B0C58LJRDD",
+    "date_utc": "2020-08-31T11:37:58.283000+00:00",
+    "text_sha256": "11976413c91a3eb39d537b636983f1bb16e903fa3e4c93cf137112e1cadd4c6c",
+    "selection_stratum": "multi"
+  },
+  {
+    "id": "eval-18",
+    "pair_id": "pair-09",
+    "review_id": "b3bfaa1416860bf92f58c1fa8f927b12224f8949e24269f163cda20e13d12fa5",
+    "parent_asin": "B0C58LJRDD",
+    "date_utc": "2020-12-05T06:32:29.848000+00:00",
+    "text_sha256": "432f0fcce718793072ac2be28fc929badba570c3e21bcf5efb4305c18a227d2d",
+    "selection_stratum": "multi"
+  }
+]

@@ -1,15 +1,48 @@
 {
+  "version": "4.0.0",
   "date": "2027-01-01",
   "build": "passed",
-  "unit_tests": {
-    "passed": 11,
+  "unit_and_module_integration_tests": {
+    "passed": 26,
     "failed": 0
   },
-  "http_adapter": "passed: status, eight replay results, denied unauthorized live, private-file exclusion, access-code-only frontend",
-  "credentials_read_or_copied": false,
-  "provider_called_for_tests": false,
-  "netlify_deployed": false,
-  "netlify_bundler_and_platform_rate_limit_verified_in_cloud": false,
-  "live_cloud_deepseek_test": "Pending owner environment configuration and first deployment",
-  "node_local": "24.13.0"
+  "coverage": [
+    "server configuration/auth/evidence checks",
+    "primary triage and category normalization",
+    "task merging, filtering, review states, CSV traceability",
+    "actual frontend module replay/edit/filter/export via minimal DOM",
+    "actual evaluation module manual/assisted/time/backup via minimal DOM",
+    "18 holdout rows, nine pairs, no replay-text/source overlap"
+  ],
+  "http_assets": "passed: nine static assets, module MIME types and safe status; private reference files excluded",
+  "actual_browser_and_responsive_layout": "not verified: browser launch failed and desktop runtime unavailable",
+  "netlify_cloud_deployment": "not performed this turn; owner existing deployment unchanged",
+  "live_cloud_deepseek_test": "pending owner deployment and one new-review check",
+  "resources": {
+    "provider_calls": 0,
+    "paid_model_test_cost": 0,
+    "new_runtime_dependencies": 0,
+    "new_data_collection": false,
+    "subagents": 0,
+    "chat_token_usage": "not exposed by runtime"
+  },
+  "dataset_readiness": {
+    "scope": "Dataset readiness only, NOT live-model or human evaluation",
+    "records": 18,
+    "replay_overlap": 0,
+    "paired_groups": 9,
+    "manual": 9,
+    "assisted": 9,
+    "prior_agent_quotes_checked": 22,
+    "all_prior_quotes_exact_substrings": true,
+    "provider_calls": 0,
+    "human_timing_records": 0,
+    "independent_human_quality_reviews": 0,
+    "live_model_performance": "not measured",
+    "efficiency_improvement": "not measured"
+  },
+  "human_timing_records": 0,
+  "independent_human_quality_reviews": 0,
+  "efficiency_improvement": "not measured",
+  "credentials_read_or_copied": false
 }

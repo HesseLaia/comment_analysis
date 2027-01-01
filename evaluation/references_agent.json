@@ -1,0 +1,470 @@
+[
+  {
+    "id": "eval-01",
+    "stratum": "insufficient",
+    "prior_agent_annotation": {
+      "review_id": "e7e14a50bf8c292593c956f5ee5ad493f712ab5f8bb806121bd57b0d6d44fdbd",
+      "annotation_status": "insufficient",
+      "review_note_zh": "正文仅表示体验糟糕并猜测朋友的机器能用多久，没有具体故障信息。",
+      "annotator": "agent:analysis_plan",
+      "annotation_method": "in_session_agent_review",
+      "issues": []
+    },
+    "reference_status": "prior agent annotation, NOT a human gold standard"
+  },
+  {
+    "id": "eval-02",
+    "stratum": "insufficient",
+    "prior_agent_annotation": {
+      "review_id": "d610a9391d4e558e811bbf8900d2a04091c6b1bf6f4c4d1f4d609ade9a58faec",
+      "annotation_status": "insufficient",
+      "review_note_zh": "仅称设备挑剔、四个月后放弃，未提供可定位的具体异常，保留原文而不强行归为硬件故障。",
+      "annotator": "data_plan",
+      "annotation_method": "in_session_agent_review",
+      "issues": []
+    },
+    "reference_status": "prior agent annotation, NOT a human gold standard"
+  },
+  {
+    "id": "eval-03",
+    "stratum": "single",
+    "prior_agent_annotation": {
+      "review_id": "b1c7988ca33645ffa65d3bff9b361c01ca03944a3b5b0c387aaa5ea061aabdd2",
+      "annotation_status": "labeled",
+      "review_note_zh": "卡纸导致停用，属于具体进纸问题；不从星级推断故障原因。",
+      "annotator": "selection_plan",
+      "annotation_method": "in_session_agent_review",
+      "issues": [
+        {
+          "category": "进纸定位与纸张适配",
+          "problem_zh": "约六个月后完全卡纸并停止工作",
+          "context_zh": "约6个月使用后",
+          "impact_zh": "停止工作",
+          "severity": "major",
+          "evidence_quote": "jammed completely and stopped working",
+          "suggestion_zh": "可先按标签规格提供装纸、尺寸设置与校准排查步骤。",
+          "verification_zh": "需核对实际纸张规格、进纸过程和校准结果；评论不足以确定传感器或纸张责任。"
+        }
+      ]
+    },
+    "reference_status": "prior agent annotation, NOT a human gold standard"
+  },
+  {
+    "id": "eval-04",
+    "stratum": "single",
+    "prior_agent_annotation": {
+      "review_id": "0a40e84247ebbdaac0f6ba1010e10d8a88cd6b045871e6ae6f60bcae8e6c992c",
+      "annotation_status": "labeled",
+      "review_note_zh": "保留打印机本体打印好的正面评价；专用品牌和免费承运商标签不适配是用户陈述，尚未验证，厂商动机不采纳。",
+      "annotator": "data_plan",
+      "annotation_method": "in_session_agent_review",
+      "issues": [
+        {
+          "category": "进纸定位与纸张适配",
+          "problem_zh": "用户认为无法使用承运商提供的免费标签，只能使用DYMO品牌。",
+          "context_zh": "希望使用承运商提供的标签。",
+          "impact_zh": "可选择的标签受限。",
+          "severity": "moderate",
+          "evidence_quote": "you can only use this label printer with DYMO Brand Shipping Labels.",
+          "suggestion_zh": "可收集被拒耗材的规格并澄清支持条件，区分尺寸、纸型与品牌。",
+          "verification_zh": "需核实是否实际测试及具体型号；不能认定4XL存在品牌锁定或销售动机。"
+        }
+      ]
+    },
+    "reference_status": "prior agent annotation, NOT a human gold standard"
+  },
+  {
+    "id": "eval-05",
+    "stratum": "multi",
+    "prior_agent_annotation": {
+      "review_id": "3e2b54d3f1150077aeedd9608f1619a6788d06e470158674d84831ec3ca68cc4",
+      "annotation_status": "labeled",
+      "review_note_zh": "空送标签与间歇失常分别提取，不根据用户使用原厂纸排除所有纸张因素。",
+      "annotator": "selection_plan",
+      "annotation_method": "in_session_agent_review",
+      "issues": [
+        {
+          "category": "进纸定位与纸张适配",
+          "problem_zh": "打印前后连续多送空白标签",
+          "context_zh": "约3个月使用后",
+          "impact_zh": "额外耗纸",
+          "severity": "moderate",
+          "evidence_quote": "3 more blank labels",
+          "suggestion_zh": "可先按标签规格提供装纸、尺寸设置与校准排查步骤。",
+          "verification_zh": "需核对实际纸张规格、进纸过程和校准结果；评论不足以确定传感器或纸张责任。"
+        },
+        {
+          "category": "设备可靠性与故障",
+          "problem_zh": "间歇不能工作，需复位全部设置",
+          "context_zh": "",
+          "impact_zh": "需重置才能恢复",
+          "severity": "major",
+          "evidence_quote": "Randomly it won't work",
+          "suggestion_zh": "可先收集使用时长、运行现象与复现记录，再安排保修或维修排查。",
+          "verification_zh": "需核对使用条件、错误记录和检测结果；不据用户猜测判定内部部件损坏。"
+        }
+      ]
+    },
+    "reference_status": "prior agent annotation, NOT a human gold standard"
+  },
+  {
+    "id": "eval-06",
+    "stratum": "multi",
+    "prior_agent_annotation": {
+      "review_id": "b749e7389c70ad95d4f8a6453307826442d7ab681fa9abb27952569c208ed02c",
+      "annotation_status": "labeled",
+      "review_note_zh": "保留半年后停用及退货限制体验，不证实缺陷来自购买渠道。",
+      "annotator": "selection_plan",
+      "annotation_method": "in_session_agent_review",
+      "issues": [
+        {
+          "category": "设备可靠性与故障",
+          "problem_zh": "用户称月度清洁仍在六个月后停止工作",
+          "context_zh": "使用约6个月；用户称每月用清洁卡",
+          "impact_zh": "",
+          "severity": "major",
+          "evidence_quote": "it stopped working.",
+          "suggestion_zh": "可先收集使用时长、运行现象与复现记录，再安排保修或维修排查。",
+          "verification_zh": "需核对使用条件、错误记录和检测结果；不据用户猜测判定内部部件损坏。"
+        },
+        {
+          "category": "售后退换与支持",
+          "problem_zh": "用户称30天后不能退货",
+          "context_zh": "",
+          "impact_zh": "担心购置损失",
+          "severity": "moderate",
+          "evidence_quote": "There is no return after 30 days",
+          "suggestion_zh": "可明确工单响应、排查升级、维修及退换的处理路径。",
+          "verification_zh": "需核对工单、响应时间和购买时适用政策，不能据评论推断商家动机。"
+        }
+      ]
+    },
+    "reference_status": "prior agent annotation, NOT a human gold standard"
+  },
+  {
+    "id": "eval-07",
+    "stratum": "insufficient",
+    "prior_agent_annotation": {
+      "review_id": "79b3666ab84eb47350906908402455f7154f82ba3aaa88ee1e32b6fc2b572bf6",
+      "annotation_status": "insufficient",
+      "review_note_zh": "正文仅为Not recommended；标题虽笼统称兼容性，但缺少平台、现象和可引用的具体正文。",
+      "annotator": "selection_plan",
+      "annotation_method": "in_session_agent_review",
+      "issues": []
+    },
+    "reference_status": "prior agent annotation, NOT a human gold standard"
+  },
+  {
+    "id": "eval-08",
+    "stratum": "insufficient",
+    "prior_agent_annotation": {
+      "review_id": "73e102de21d14e27e1fecaca1a0ac5272c05da15aaaa8aaacd239b531e428721",
+      "annotation_status": "insufficient",
+      "review_note_zh": "正文主要是替代产品推荐、同款贴牌及价差断言，缺少自身具体异常；不以标题或推测补写打印质量事实。",
+      "annotator": "data_plan",
+      "annotation_method": "in_session_agent_review",
+      "issues": []
+    },
+    "reference_status": "prior agent annotation, NOT a human gold standard"
+  },
+  {
+    "id": "eval-09",
+    "stratum": "single",
+    "prior_agent_annotation": {
+      "review_id": "c887947d917c7e9efeb674291aa879befa0ba1a2280387da5d228455a5e46716",
+      "annotation_status": "labeled",
+      "review_note_zh": "闭合压力不足是用户猜测；可确认的是七个月后打印不再可靠。",
+      "annotator": "selection_plan",
+      "annotation_method": "in_session_agent_review",
+      "issues": [
+        {
+          "category": "设备可靠性与故障",
+          "problem_zh": "使用约七个月后打印不再可靠，具体原因未确认。",
+          "context_zh": "约7个月、3500张标签",
+          "impact_zh": "",
+          "severity": "moderate",
+          "evidence_quote": "there doesn't seem to be enough pressure on the closure to print reliably.",
+          "suggestion_zh": "可先收集使用时长、运行现象与复现记录，再安排保修或维修排查。",
+          "verification_zh": "需检测闭合状态和打印表现；压力不足仅为用户猜测，不应当作已确认机械原因。",
+          "original_problem_zh": "使用七个月后闭合相关打印表现不可靠"
+        }
+      ]
+    },
+    "reference_status": "prior agent annotation, NOT a human gold standard"
+  },
+  {
+    "id": "eval-10",
+    "stratum": "single",
+    "prior_agent_annotation": {
+      "review_id": "7ce3efafbc055ba0dfc76f4d3f4e88b4c4b5f155f5345c1e2385fd1f940dfd25",
+      "annotation_status": "labeled",
+      "review_note_zh": "前期安装问题没有细节，不另分类；明确问题是数周后跳标签。",
+      "annotator": "agent:analysis_plan",
+      "annotation_method": "in_session_agent_review",
+      "issues": [
+        {
+          "category": "进纸定位与纸张适配",
+          "problem_zh": "用户称开始使用后数周出现跳标签，之后每次打印都遇到问题。",
+          "context_zh": "用于小型 Etsy 店铺，使用数周后",
+          "impact_zh": "打印过程持续受影响。",
+          "severity": "moderate",
+          "evidence_quote": "everything was working fine until a few weeks after where labels were skipping now it seems every time I print I’m having issues.",
+          "suggestion_zh": "检查标签识别与校准，并对比不同批次耗材。",
+          "verification_zh": "未核实纸张、驱动及视频所示现象，不能据此定位根因。"
+        }
+      ]
+    },
+    "reference_status": "prior agent annotation, NOT a human gold standard"
+  },
+  {
+    "id": "eval-11",
+    "stratum": "multi",
+    "prior_agent_annotation": {
+      "review_id": "195762bab004fe55e238181c353f407053fd275deb211af70c6d2ebc86a1856e",
+      "annotation_status": "labeled",
+      "review_note_zh": "记录评论时期的Stamps.com兼容经历及支持流程；不将用户建议的第三方驱动下载作为当前已验证方案。",
+      "annotator": "data_plan",
+      "annotation_method": "in_session_agent_review",
+      "issues": [
+        {
+          "category": "连接驱动与平台兼容",
+          "problem_zh": "用户报告Rollo驱动未能与其Stamps.com软件正常配合。",
+          "context_zh": "在Stamps.com软件中打印。",
+          "impact_zh": "需要额外寻找其他技术人员提供的变通方案。",
+          "severity": "major",
+          "evidence_quote": "Rollo printers are NOT SUPPORTED by Stamps.com software.  The drivers for Rollo do not work.",
+          "suggestion_zh": "可核对当时及当前兼容表，并提供经过验证的官方驱动与设置路径。",
+          "verification_zh": "需核实软件、系统、驱动版本及实际测试；不能将该历史评论泛化为当前平台不支持。"
+        },
+        {
+          "category": "售后退换与支持",
+          "problem_zh": "用户认为邮件求助先转文章的流程延迟了问题解决。",
+          "context_zh": "联系Rollo技术支持。",
+          "impact_zh": "等待支持步骤，求助过程受阻。",
+          "severity": "moderate",
+          "evidence_quote": "You have to email for tech help, and then you are referred to an article that may help.",
+          "suggestion_zh": "可根据报错和已尝试步骤直接升级工单，并明确回访时间。",
+          "verification_zh": "需核实工单往返记录和实际等待时长。"
+        }
+      ]
+    },
+    "reference_status": "prior agent annotation, NOT a human gold standard"
+  },
+  {
+    "id": "eval-12",
+    "stratum": "multi",
+    "prior_agent_annotation": {
+      "review_id": "d155f38b76eb931c4f5e94bb87801c6ddc9b026f5501ac7be69c6b8d0696be6b",
+      "annotation_status": "labeled",
+      "review_note_zh": "按操作中断、走纸、平台扩展及客服四类保留，未从标题单独补写打印质量。",
+      "annotator": "agent:analysis_plan",
+      "annotation_method": "in_session_agent_review",
+      "issues": [
+        {
+          "category": "设置操作与工作流",
+          "problem_zh": "用户称每次只能打印一张，之后必须重启电源再逐页打印。",
+          "context_zh": "尝试多次配置后",
+          "impact_zh": "无法连续批量打印。",
+          "severity": "major",
+          "evidence_quote": "I can only get the printer to work printing 1 label at a time, I then have to power cycle the machine and reprint each page at a time.",
+          "suggestion_zh": "验证连续任务和单页任务的差异并提供恢复路径。",
+          "verification_zh": "未核实软件版本、队列或电源状态。",
+          "original_category": "设置操作与工作流程"
+        },
+        {
+          "category": "进纸定位与纸张适配",
+          "problem_zh": "用户称经常发生送纸错误。",
+          "context_zh": "",
+          "impact_zh": "",
+          "severity": "moderate",
+          "evidence_quote": "The printer misfeeds frequently",
+          "suggestion_zh": "核对纸张校准及连续送纸，收集错误样张。",
+          "verification_zh": "未说明标签规格与具体错送形式。"
+        },
+        {
+          "category": "连接驱动与平台兼容",
+          "problem_zh": "用户称 UPS Chrome 扩展不能正常工作。",
+          "context_zh": "UPS Chrome 扩展",
+          "impact_zh": "",
+          "severity": "moderate",
+          "evidence_quote": "the UPS Chrome extension does not work properly.",
+          "suggestion_zh": "核查扩展版本和浏览器兼容条件。",
+          "verification_zh": "尚未确认扩展故障由哪一软件或平台引起。"
+        },
+        {
+          "category": "售后退换与支持",
+          "problem_zh": "用户称邮件和在线求助未解决问题，且预约回电未履行。",
+          "context_zh": "联系技术支持时",
+          "impact_zh": "问题持续且未获得承诺的回电。",
+          "severity": "moderate",
+          "evidence_quote": "When contacting tech support they have put me off and did not call when they scheduled a time.",
+          "suggestion_zh": "核对工单、预约回电记录及问题升级机制。",
+          "verification_zh": "未独立核实客服往来。"
+        }
+      ]
+    },
+    "reference_status": "prior agent annotation, NOT a human gold standard"
+  },
+  {
+    "id": "eval-13",
+    "stratum": "insufficient",
+    "prior_agent_annotation": {
+      "review_id": "ad8972f5c608dabdd664f0c880bb4c969de1f3043e224e0bd4d88c61fa1816de",
+      "annotation_status": "insufficient",
+      "review_note_zh": "正文只有Not working at all，缺少设置阶段、报错或具体失效现象，不能定位问题。",
+      "annotator": "data_plan",
+      "annotation_method": "in_session_agent_review",
+      "issues": []
+    },
+    "reference_status": "prior agent annotation, NOT a human gold standard"
+  },
+  {
+    "id": "eval-14",
+    "stratum": "insufficient",
+    "prior_agent_annotation": {
+      "review_id": "fe225c33f8303ae825db6d63c7aefe40b5bcd505a8124e3c600c04128aa4676d",
+      "annotation_status": "insufficient",
+      "review_note_zh": "正文仅笼统称设置不易和头痛，未说明哪一步、何种错误或具体影响；不据标题补写退货经历。",
+      "annotator": "data_plan",
+      "annotation_method": "in_session_agent_review",
+      "issues": []
+    },
+    "reference_status": "prior agent annotation, NOT a human gold standard"
+  },
+  {
+    "id": "eval-15",
+    "stratum": "single",
+    "prior_agent_annotation": {
+      "review_id": "d2d8fa64353c0f024fbef3b251afab66557b5556258e89665b8c3e2945807b14",
+      "annotation_status": "labeled",
+      "review_note_zh": "只提取Mac安装、短期后断连及无法重装；电脑中病毒属于未经验证的用户指控，不计入事实或问题类别。",
+      "annotator": "data_plan",
+      "annotation_method": "in_session_agent_review",
+      "issues": [
+        {
+          "category": "连接驱动与平台兼容",
+          "problem_zh": "Mac端安装耗时，短期正常后断开，之后无法重新安装使用。",
+          "context_zh": "在Mac上安装并使用数天。",
+          "impact_zh": "设备被闲置，无法继续使用。",
+          "severity": "major",
+          "evidence_quote": "We tried it on the Mac and it took hours to install then it only worked for a few days and it disconnected itself. We haven’t been able to install it since. It’s a paper weight now.",
+          "suggestion_zh": "可核对系统与官方驱动版本，保留安装和断连日志后走兼容排查。",
+          "verification_zh": "需核实具体系统、安装包来源及报错；不能证明存在病毒，也不能把时间先后当感染因果。"
+        }
+      ]
+    },
+    "reference_status": "prior agent annotation, NOT a human gold standard"
+  },
+  {
+    "id": "eval-16",
+    "stratum": "single",
+    "prior_agent_annotation": {
+      "review_id": "8d8e5ac3c2bac369b0c807f3edc2dfb70337a129b42a4b96e23003281cfcc5a7",
+      "annotation_status": "labeled",
+      "review_note_zh": "用户报告在Mac安装失败；不是对所有Mac机型的验证结论。",
+      "annotator": "selection_plan",
+      "annotation_method": "in_session_agent_review",
+      "issues": [
+        {
+          "category": "连接驱动与平台兼容",
+          "problem_zh": "按多个教程操作仍无法在Mac安装使用",
+          "context_zh": "Mac；尝试视频、手册及网络教程",
+          "impact_zh": "无法使用",
+          "severity": "major",
+          "evidence_quote": "It doesn’t work OR download to a Mac!",
+          "suggestion_zh": "可按系统、驱动版本和具体平台提供分步兼容性检查。",
+          "verification_zh": "需核对评论当时的系统、驱动、平台及历史支持范围，不推断当前版本仍存在问题。"
+        }
+      ]
+    },
+    "reference_status": "prior agent annotation, NOT a human gold standard"
+  },
+  {
+    "id": "eval-17",
+    "stratum": "multi",
+    "prior_agent_annotation": {
+      "review_id": "934ab4e8730abe26442fca8359414e502885478ea2d425bde41e86858266729c",
+      "annotation_status": "labeled",
+      "review_note_zh": "保留易安装的正面表述，另提取偏淡、送纸和赠品条件预期。",
+      "annotator": "selection_plan",
+      "annotation_method": "in_session_agent_review",
+      "issues": [
+        {
+          "category": "打印质量与清晰度",
+          "problem_zh": "用户认为打印偏淡",
+          "context_zh": "",
+          "impact_zh": "",
+          "severity": "moderate",
+          "evidence_quote": "The printing is kind of light though.",
+          "suggestion_zh": "可先提供清晰度设置与合格打印样张检查流程。",
+          "verification_zh": "需核对打印样张、标签材质及实际设置，不能仅凭评论确定硬件原因。"
+        },
+        {
+          "category": "说明规格与配件预期",
+          "problem_zh": "领取赠品后才得知需留评价并等待",
+          "context_zh": "",
+          "impact_zh": "对赠品条件和等待不满",
+          "severity": "moderate",
+          "evidence_quote": "also have to leave a review",
+          "suggestion_zh": "可在购买或安装前突出限制条件、所需配件和适用场景。",
+          "verification_zh": "需核对购买时的商品说明、变体及实际需求，不把历史体验直接认定为虚假宣传。"
+        },
+        {
+          "category": "进纸定位与纸张适配",
+          "problem_zh": "用户报告无法一次只送一张标签",
+          "context_zh": "",
+          "impact_zh": "",
+          "severity": "moderate",
+          "evidence_quote": "FEED ONE LABEL AT A TIME",
+          "suggestion_zh": "可先按标签规格提供装纸、尺寸设置与校准排查步骤。",
+          "verification_zh": "需核对实际纸张规格、进纸过程和校准结果；评论不足以确定传感器或纸张责任。"
+        }
+      ]
+    },
+    "reference_status": "prior agent annotation, NOT a human gold standard"
+  },
+  {
+    "id": "eval-18",
+    "stratum": "multi",
+    "prior_agent_annotation": {
+      "review_id": "b3bfaa1416860bf92f58c1fa8f927b12224f8949e24269f163cda20e13d12fa5",
+      "annotation_status": "labeled",
+      "review_note_zh": "旋转/尺寸、用户所称过热后停印、支持未解决分别保留；不认定实际温度或安全危险。",
+      "annotator": "selection_plan",
+      "annotation_method": "in_session_agent_review",
+      "issues": [
+        {
+          "category": "设置操作与工作流",
+          "problem_zh": "无法让标签旋转或正确适配",
+          "context_zh": "",
+          "impact_zh": "小型业务打印受阻",
+          "severity": "major",
+          "evidence_quote": "get the labels to rotate or fit correctly",
+          "suggestion_zh": "可提供对应任务的短操作指南与失败后的恢复步骤。",
+          "verification_zh": "需复现用户任务和设置，区分使用门槛、软件流程与设备异常。"
+        },
+        {
+          "category": "设备可靠性与故障",
+          "problem_zh": "用户称初次几次使用发热，此后无法打印",
+          "context_zh": "初次几次使用后",
+          "impact_zh": "",
+          "severity": "major",
+          "evidence_quote": "And after that nothing would print.",
+          "suggestion_zh": "可先收集使用时长、运行现象与复现记录，再安排保修或维修排查。",
+          "verification_zh": "需测量温度并复现停印过程；过热及其与停印的因果均未独立验证。"
+        },
+        {
+          "category": "售后退换与支持",
+          "problem_zh": "联系支持后仍只获重复操作指导",
+          "context_zh": "",
+          "impact_zh": "",
+          "severity": "moderate",
+          "evidence_quote": "keep telling me the same thing",
+          "suggestion_zh": "可明确工单响应、排查升级、维修及退换的处理路径。",
+          "verification_zh": "需核对工单、响应时间和购买时适用政策，不能据评论推断商家动机。"
+        }
+      ]
+    },
+    "reference_status": "prior agent annotation, NOT a human gold standard"
+  }
+]

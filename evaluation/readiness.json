@@ -1,0 +1,15 @@
+{
+  "scope": "Dataset readiness only, NOT live-model or human evaluation",
+  "records": 18,
+  "replay_overlap": 0,
+  "paired_groups": 9,
+  "manual": 9,
+  "assisted": 9,
+  "prior_agent_quotes_checked": 22,
+  "all_prior_quotes_exact_substrings": true,
+  "provider_calls": 0,
+  "human_timing_records": 0,
+  "independent_human_quality_reviews": 0,
+  "live_model_performance": "not measured",
+  "efficiency_improvement": "not measured"
+}

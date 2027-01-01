@@ -58,5 +58,5 @@
       "annotation_source": "v1 reviewed annotations; role actions prepared for v2 replay, not a live API response"
     }
   ],
-  "mode_note": "Replay uses real historical comments and precomputed, evidence-checked annotations. Role actions are editable demonstration suggestions. No live model was called."
+  "mode_note": "Replay uses real historical comments and precomputed, evidence-checked annotations. Role actions are editable demonstration suggestions. No live model was called. V4: primary triage and focused follow-up actions manually prepared by the coding assistant from the same supplied comments; not live outputs and not human evaluation results."
 }
