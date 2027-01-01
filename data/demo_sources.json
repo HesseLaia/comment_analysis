@@ -1,0 +1,62 @@
+{
+  "dataset": "Amazon Reviews 2023",
+  "sources": [
+    {
+      "demo_id": "demo-01",
+      "source_review_id": "397ebca3030be9c7858cdb227e036f67102fed2b1e063b75144b91ff3540eaff",
+      "parent_asin": "B09D4ZT1RH",
+      "date_utc": "2021-02-28T05:57:13.501000+00:00",
+      "annotation_source": "v1 reviewed annotations; role actions prepared for v2 replay, not a live API response"
+    },
+    {
+      "demo_id": "demo-02",
+      "source_review_id": "7e6349d01256d85302cf754f662af4fbce0186a8362bc457affc8a04a2c71144",
+      "parent_asin": "B09D4ZT1RH",
+      "date_utc": "2016-09-23T15:53:49+00:00",
+      "annotation_source": "v1 reviewed annotations; role actions prepared for v2 replay, not a live API response"
+    },
+    {
+      "demo_id": "demo-03",
+      "source_review_id": "bf056e99107aaf9732f637241a8311ac493df562c653d92e255bd4f4dfef3be7",
+      "parent_asin": "B01MA3EYC5",
+      "date_utc": "2020-11-26T02:31:49.372000+00:00",
+      "annotation_source": "v1 reviewed annotations; role actions prepared for v2 replay, not a live API response"
+    },
+    {
+      "demo_id": "demo-04",
+      "source_review_id": "42cf60faf1b71fd86879542eab760ff56623a5db0a36ac6ceafd876439ec6d1c",
+      "parent_asin": "B01MA3EYC5",
+      "date_utc": "2018-08-26T17:53:47.031000+00:00",
+      "annotation_source": "v1 reviewed annotations; role actions prepared for v2 replay, not a live API response"
+    },
+    {
+      "demo_id": "demo-05",
+      "source_review_id": "f6e85046e47ece3b425f9119e88a62e30d4bdd9916f08a766e7c7fada2e6510e",
+      "parent_asin": "B0C58LJRDD",
+      "date_utc": "2021-04-29T07:45:19.048000+00:00",
+      "annotation_source": "v1 reviewed annotations; role actions prepared for v2 replay, not a live API response"
+    },
+    {
+      "demo_id": "demo-06",
+      "source_review_id": "e7883a8032e72fa442f35215857c1070ef1c6a3f8b2c3c06466962e1b38f5376",
+      "parent_asin": "B0C58LJRDD",
+      "date_utc": "2022-01-02T20:17:25.918000+00:00",
+      "annotation_source": "v1 reviewed annotations; role actions prepared for v2 replay, not a live API response"
+    },
+    {
+      "demo_id": "demo-07",
+      "source_review_id": "88a560d8e89b3ca43ae4dfd76d1ba099a3d1ced9b030ca4d5f3ec460359b39c4",
+      "parent_asin": "B0C58LJRDD",
+      "date_utc": "2021-12-24T16:44:02.382000+00:00",
+      "annotation_source": "v1 reviewed annotations; role actions prepared for v2 replay, not a live API response"
+    },
+    {
+      "demo_id": "demo-08",
+      "source_review_id": "3a87d17db6b9c2597e20f4cd2a8f0777005a581a60a90f6ce3b2975c2e38afac",
+      "parent_asin": "B0C58LJRDD",
+      "date_utc": "2021-06-30T16:35:55.464000+00:00",
+      "annotation_source": "v1 reviewed annotations; role actions prepared for v2 replay, not a live API response"
+    }
+  ],
+  "mode_note": "Replay uses real historical comments and precomputed, evidence-checked annotations. Role actions are editable demonstration suggestions. No live model was called."
+}

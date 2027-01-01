@@ -1,0 +1,13 @@
+{
+  "name": "review-workbench-netlify",
+  "version": "3.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test test/*.test.mjs",
+    "dev": "node scripts/dev.mjs",
+    "deploy": "npm run build && npx netlify-cli deploy --prod"
+  }
+}
